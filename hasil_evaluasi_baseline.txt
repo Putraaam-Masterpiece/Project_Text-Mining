@@ -1,0 +1,25 @@
+HASIL BASELINE (label otomatis / weak labels)
+Jumlah dokumen: 600
+Fitur TF-IDF: 1000
+Pembagian: 80% latih, 20% uji (stratified, random_state=42)
+Accuracy: 0.6833
+
+Distribusi label:
+Politik      308
+Olahraga     127
+Kesehatan     89
+Ekonomi       76
+
+Classification report:
+              precision    recall  f1-score   support
+
+     Ekonomi       0.42      0.33      0.37        15
+   Kesehatan       0.71      0.67      0.69        18
+     Olahraga       0.56      0.60      0.58        25
+     Politik       0.78      0.81      0.79        62
+
+    accuracy                           0.68       120
+   macro avg       0.61      0.60      0.61       120
+weighted avg       0.68      0.68      0.68       120
+
+PENTING: label bukan ground truth manual. Skor ini tidak boleh diklaim sebagai akurasi kategori berita yang sebenarnya.

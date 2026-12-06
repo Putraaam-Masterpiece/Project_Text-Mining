@@ -1,0 +1,26 @@
+UNIVERSITAS JEMBER
+FAKULTAS ILMU KOMPUTER
+PROGRAM STUDI TEKNOLOGI INFORMASI
+LAPORAN PROJECT TEXT MINING
+KLASIFIKASI DOKUMEN BERITA MENGGUNAKAN TF-IDF DAN SUPPORT VECTOR MACHINE
+
+Disusun oleh:
+Nama: [Isi Nama]
+NIM: 242410102070
+MATA KULIAH TEXT MINING
+2026
+
+BAB I PENDAHULUAN
+Dataset yang digunakan belum memiliki anotasi empat kategori yang diverifikasi. Kolom kategori sumber hanya berisi nilai umum "Berita". Label empat kelas adalah weak labels otomatis dan perlu divalidasi manusia.
+
+BAB II LANDASAN TEORI
+Text mining, TF-IDF, Linear Support Vector Machine, dan evaluasi model.
+
+BAB III METODOLOGI
+Pembentukan label otomatis, pembagian 80:20, pelatihan LinearSVC, kalibrasi sigmoid, serialisasi model, dan integrasi Streamlit.
+
+BAB IV HASIL
+Accuracy pada label otomatis: 66,67%. Macro F1: 0,50. Angka tersebut bukan akurasi terhadap kategori berita yang benar.
+
+BAB V KESIMPULAN DAN SARAN
+Prototipe berhasil dibuat. Label perlu divalidasi manual dan model dilatih ulang menggunakan label yang dikoreksi.
